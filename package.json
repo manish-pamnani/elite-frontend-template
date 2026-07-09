@@ -9,9 +9,23 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "next": "16.2.10",
-    "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "@lemonsqueezy/lemonsqueezy.js": "^4.0.0",
+    "@next/third-parties": "^16.2.10",
+    "@react-email/components": "^1.0.12",
+    "@react-email/render": "^2.0.10",
+    "@sanity/client": "^7.23.0",
+    "@sanity/image-url": "^2.1.1",
+    "clsx": "^2.1.1",
+    "dodopayments": "^2.42.1",
+    "firebase": "^12.15.0",
+    "next": "^15.5.20",
+    "next-sanity": "^11.6.13",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "resend": "^6.17.2",
+    "tailwind-merge": "^3.6.0",
+    "zod": "^4.4.3",
+    "zustand": "^5.0.14"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
@@ -19,7 +33,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.2.10",
+    "eslint-config-next": "^15.5.20",
     "tailwindcss": "^4",
     "typescript": "^5"
   }
